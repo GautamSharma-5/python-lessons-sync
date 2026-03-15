@@ -1,0 +1,182 @@
+[
+    {
+        "id": "761376",
+        "level": 1,
+        "title": "Variables and Assignment",
+        "short_explanation": "Variables are named storage locations for values. The '=' sign is the assignment operator used to give a value to a variable.",
+        "short_explanation_hinglish": "Variables values store karne ki named locations hoti hain. '=' sign assignment operator hai jo variable ko value deta hai.",
+        "syntax": "variable_name = value",
+        "deep_explanation": "In Python, you don't need to 'declare' a variable before assigning a value to it, nor do you need to specify its type. Python uses dynamic typing, meaning a variable's type is inferred at runtime and can even change later. The assignment operator '=' assigns the value on its right to the variable on its left. Reassigning a variable uses the same operator.",
+        "deep_explanation_hinglish": "Python mein, aapko variable ko value assign karne se pehle 'declare' karne ya uska type specify karne ki zaroorat nahi hoti. Python dynamic typing use karta hai, jiska matlab hai ki variable ka type runtime par infer kiya jata hai aur baad mein change bhi ho sakta hai. Assignment operator '=' apne right side ki value ko left side ke variable ko assign karta hai. Ek existing variable ko naye value se reassign karne ke liye bhi yahi operator use hota hai.",
+        "code_snippet": "spam_amount = 0\nspam_amount = spam_amount + 4",
+        "question": "Which of the following is true about variable assignment in Python?",
+        "options": [
+            "Variables must be declared with their type before assignment.",
+            "The '=' operator is used to assign a value to a variable.",
+            "Once a variable is assigned a type (e.g., integer), it cannot store a different type later."
+        ],
+        "answer": "The '=' operator is used to assign a value to a variable."
+    },
+    {
+        "id": "319684",
+        "level": 1,
+        "title": "Comments in Python",
+        "short_explanation": "Comments are explanatory notes in your code ignored by Python. They start with the '#' symbol.",
+        "short_explanation_hinglish": "Comments aapke code mein explanatory notes hote hain jinhe Python ignore karta hai. Ye '#' symbol se shuru hote hain.",
+        "syntax": "# This is a comment",
+        "deep_explanation": "Comments are crucial for making your code readable and understandable to yourself and others. Anything on a line following a '#' symbol is treated as a comment by the Python interpreter and is not executed. They are used to explain complex logic, provide context, or temporarily disable code.",
+        "deep_explanation_hinglish": "Comments aapke code ko padhne aur samajhne mein aasan banane ke liye bahut zaroori hote hain. '#' symbol ke baad line mein jo kuch bhi hota hai, Python interpreter use comment maanta hai aur execute nahi karta. Inka upyog complex logic ko explain karne, context provide karne ya temporary taur par code ko disable karne ke liye kiya jata hai.",
+        "code_snippet": "# This line is a comment\nspam_amount = 0 # Inline comment",
+        "question": "How do you start a single-line comment in Python?",
+        "options": [
+            "\/\/",
+            "\/*",
+            "#"
+        ],
+        "answer": "#"
+    },
+    {
+        "id": "180927",
+        "level": 1,
+        "title": "Function Calls (`print()`)",
+        "short_explanation": "`print()` is a built-in Python function that displays values on the screen. Functions are called by putting parentheses after their name.",
+        "short_explanation_hinglish": "`print()` ek built-in Python function hai jo values ko screen par dikhati hai. Functions ko unke naam ke baad parentheses lagakar call kiya jata hai.",
+        "syntax": "function_name(argument1, argument2)",
+        "deep_explanation": "Functions are blocks of reusable code designed to perform a specific task. To 'call' or execute a function, you write its name followed by parentheses `()`. Any values you want to pass to the function as input are placed inside these parentheses as 'arguments'. The `print()` function, for instance, takes one or more arguments and outputs them to the console.",
+        "deep_explanation_hinglish": "Functions reusable code ke blocks hote hain jo ek specific task perform karne ke liye banaye jaate hain. Ek function ko 'call' ya execute karne ke liye, aap uska naam likhte hain aur uske baad parentheses `()` lagate hain. Jo bhi values aap function ko input ke roop mein dena chahte hain, unhe in parentheses ke andar 'arguments' ke roop mein rakha jata hai. Jaise, `print()` function ek ya ek se adhik arguments leta hai aur unhe console par output karta hai.",
+        "code_snippet": "spam_amount = 0\nprint(spam_amount)\nprint(\"Hello, Python!\")",
+        "question": "What is the purpose of the `print()` function in Python?",
+        "options": [
+            "To perform mathematical calculations.",
+            "To display output on the screen.",
+            "To define a new variable."
+        ],
+        "answer": "To display output on the screen."
+    },
+    {
+        "id": "673248",
+        "level": 1,
+        "title": "Code Blocks and Indentation",
+        "short_explanation": "Python uses indentation (whitespace) to define code blocks, unlike other languages that use curly braces. A colon (:) indicates a new block starts.",
+        "short_explanation_hinglish": "Python code blocks ko define karne ke liye indentation (whitespace) use karta hai, curly braces ki jagah. Colon (:) indicate karta hai ki ek naya block shuru ho raha hai.",
+        "syntax": "if condition:\n    indented_code_block\nelse:\n    another_indented_block",
+        "deep_explanation": "In Python, the structure of your code is defined by whitespace. Lines of code that belong to a particular block (like an `if` statement, `for` loop, or function definition) must be indented by the same amount. The colon (:) at the end of a statement (like `if` or `def`) signals that a new indented code block is about to begin. This enforced indentation improves code readability significantly.",
+        "deep_explanation_hinglish": "Python mein, aapke code ka structure whitespace se define hota hai. Code ki jo lines kisi khaas block se belong karti hain (jaise `if` statement, `for` loop, ya function definition), unhe same amount mein indent karna zaroori hai. Ek statement ke end mein colon (:) (jaise `if` ya `def`) signal deta hai ki ek naya indented code block shuru hone wala hai. Ye enforced indentation code ki readability ko bahut badhata hai.",
+        "code_snippet": "if spam_amount > 0:\n    print(\"But I don't want ANY spam!\")\n    print(\"Really!\")\nprint(\"Outside if block\")",
+        "question": "How does Python determine which lines of code belong to an `if` statement block?",
+        "options": [
+            "By enclosing the block in curly braces `{}`.",
+            "By ending the `if` line with a semicolon `;`.",
+            "By indenting the lines of code within the block."
+        ],
+        "answer": "By indenting the lines of code within the block."
+    },
+    {
+        "id": "290345",
+        "level": 1,
+        "title": "Strings in Python",
+        "short_explanation": "Strings are sequences of characters used to store text. They can be defined using either single quotes (`) or double quotes (\").",
+        "short_explanation_hinglish": "Strings characters ka sequence hote hain jo text store karne ke liye use hote hain. Inhe single quotes (`) ya double quotes (\") se define kiya ja sakta hai.",
+        "syntax": "'Hello world' or \"Hello world\"",
+        "deep_explanation": "A string is a fundamental data type in Python, representing textual data. You can enclose string literals in either single or double quotation marks, as long as you are consistent within a single string. If a string itself contains a quote character, it's often best to use the other type of quote for the string's delimiters to avoid syntax errors, or use an escape character.",
+        "deep_explanation_hinglish": "String Python mein ek basic data type hai, jo textual data ko represent karta hai. Aap string literals ko single ya double quotation marks mein enclose kar sakte hain, bas ek hi string ke andar consistency maintain karni hogi. Agar kisi string mein hi ek quote character hai, to syntax errors se bachne ke liye string ke delimiters ke liye dusre type ka quote use karna behtar hota hai, ya escape character ka upyog karein.",
+        "code_snippet": "my_string = \"Hello, world!\"\nanother_string = 'Python is fun.'\nmixed_quotes = \"I don't want spam!\"",
+        "question": "Which of the following is a valid way to create a string in Python?",
+        "options": [
+            "text = Hello",
+            "text = 'Hello world'",
+            "text = [Hello world]"
+        ],
+        "answer": "text = 'Hello world'"
+    },
+    {
+        "id": "402179",
+        "level": 1,
+        "title": "String Multiplication with Operator Overloading",
+        "short_explanation": "The '*' operator can repeat a string a specified number of times when multiplied by an integer. This is an example of operator overloading.",
+        "short_explanation_hinglish": "'*' operator ek string ko integer se multiply karne par use utni baar repeat kar sakta hai. Ye operator overloading ka ek example hai.",
+        "syntax": "string_value * integer_value",
+        "deep_explanation": "Python's operators like '*' are 'overloaded,' meaning they can perform different operations depending on the data types they are applied to. When '*' is used between two numbers, it performs multiplication. However, when it's used between a string and an integer, it concatenates (joins) the string with itself the number of times specified by the integer, effectively repeating it.",
+        "deep_explanation_hinglish": "Python ke operators jaise '*' 'overloaded' hote hain, matlab ki ve alag-alag data types par apply hone par alag-alag operations perform kar sakte hain. Jab '*' do numbers ke beech use hota hai, to woh multiplication karta hai. Lekin, jab ise ek string aur ek integer ke beech use kiya jata hai, to yeh string ko utni baar repeat karta hai jitni baar integer specify karta hai, use effectively repeat karta hai.",
+        "code_snippet": "viking_song = \"Spam \" * 4\nprint(viking_song) # Output: Spam Spam Spam Spam ",
+        "question": "What will be the output of `'Python' * 2`?",
+        "options": [
+            "PythonPython",
+            "Python 2",
+            "Error"
+        ],
+        "answer": "PythonPython"
+    },
+    {
+        "id": "936451",
+        "level": 1,
+        "title": "Numbers (int, float) and `type()` Function",
+        "short_explanation": "Python has integers (`int`) for whole numbers and floating-point numbers (`float`) for decimals. The `type()` function tells you the data type of a value.",
+        "short_explanation_hinglish": "Python mein poore numbers ke liye integers (`int`) aur decimal numbers ke liye floating-point numbers (`float`) hote hain. `type()` function aapko kisi value ka data type batata hai.",
+        "syntax": "type(variable_or_value)",
+        "deep_explanation": "Numbers are fundamental data types. `int` represents whole numbers (positive, negative, or zero) without a decimal point. `float` represents real numbers and includes a decimal point. The `type()` is a built-in function that is incredibly useful for debugging and understanding your code, as it returns the class type of the argument passed to it.",
+        "deep_explanation_hinglish": "Numbers basic data types hain. `int` poore numbers (positive, negative, ya zero) ko decimal point ke bina represent karta hai. `float` real numbers ko represent karta hai aur usme decimal point hota hai. `type()` ek built-in function hai jo debugging aur apne code ko samajhne ke liye bahut upyogi hai, kyunki yeh us argument ka class type return karta hai jo usko pass kiya gaya hai.",
+        "code_snippet": "num_int = 10\nnum_float = 19.95\nprint(type(num_int))\nprint(type(num_float))",
+        "question": "What will `type(10.5)` return?",
+        "options": [
+            "<class 'int'>",
+            "<class 'float'>",
+            "<class 'str'>"
+        ],
+        "answer": "<class 'float'>"
+    },
+    {
+        "id": "528704",
+        "level": 1,
+        "title": "Arithmetic Operators in Python",
+        "short_explanation": "Python supports standard arithmetic operations like addition (+), subtraction (-), multiplication (*), division (\/), floor division (\/\/), modulus (%), and exponentiation (**).",
+        "short_explanation_hinglish": "Python standard arithmetic operations ko support karta hai jaise addition (+), subtraction (-), multiplication (*), division (\/), floor division (\/\/), modulus (%), aur exponentiation (**).",
+        "syntax": "a + b\na - b\na * b\na \/ b\na \/\/ b\na % b\na ** b",
+        "deep_explanation": "Python provides a comprehensive set of arithmetic operators. Division has two forms: '\/' (true division) always returns a float, giving a precise quotient, while '\/\/' (floor division) returns an integer (or float for float inputs) which is the quotient rounded down to the nearest whole number. The '%' (modulus) operator returns the remainder of a division. '**' is used for exponentiation (raising to a power).",
+        "deep_explanation_hinglish": "Python arithmetic operators ka ek comprehensive set provide karta hai. Division ke do forms hain: '\/' (true division) hamesha float return karta hai, jo ek precise quotient deta hai, jabki '\/\/' (floor division) ek integer (ya float, agar inputs float hon) return karta hai jo nearest poore number tak rounded down quotient hota hai. '%' (modulus) operator division ka remainder return karta hai. '**' exponentiation (power tak raise karna) ke liye use hota hai.",
+        "code_snippet": "print(5 \/ 2)   # True division: 2.5\nprint(5 \/\/ 2)  # Floor division: 2\nprint(7 % 3)   # Modulus: 1\nprint(2 ** 3)  # Exponentiation: 8",
+        "question": "What is the result of `7 \/\/ 3` in Python?",
+        "options": [
+            "2.333...",
+            "2",
+            "1"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": "194056",
+        "level": 1,
+        "title": "Order of Operations (PEMDAS)",
+        "short_explanation": "Python follows the standard mathematical order of operations (PEMDAS\/BODMAS): Parentheses, Exponents, Multiplication\/Division, Addition\/Subtraction. Parentheses can be used to override this default order.",
+        "short_explanation_hinglish": "Python mathematical order of operations (PEMDAS\/BODMAS) ko follow karta hai: Parentheses, Exponents, Multiplication\/Division, Addition\/Subtraction. Parentheses ka use is default order ko override karne ke liye kiya ja sakta hai.",
+        "syntax": "(expression) ** expression * expression \/ expression + expression - expression",
+        "deep_explanation": "Just like in traditional mathematics, Python evaluates expressions based on a specific hierarchy. Operations inside parentheses are evaluated first, followed by exponents, then multiplication and division (from left to right), and finally addition and subtraction (from left to right). Using parentheses `()` allows you to explicitly control the order of evaluation, ensuring calculations are performed exactly as intended.",
+        "deep_explanation_hinglish": "Traditional mathematics ki tarah, Python bhi expressions ko ek specific hierarchy ke base par evaluate karta hai. Parentheses ke andar ke operations pehle evaluate hote hain, uske baad exponents, phir multiplication aur division (left se right), aur ant mein addition aur subtraction (left se right). Parentheses `()` ka upyog karke aap evaluation ke order ko explicitly control kar sakte hain, jisse yeh confirm ho ki calculations bilkul waise hi perform ho jaise intend kiye gaye hain.",
+        "code_snippet": "print(8 - 3 + 2)       # 7\nprint(-3 + 4 * 2)      # 5\nprint((25 + 190) \/ 100) # Forces addition first: 2.15",
+        "question": "What is the output of the expression `5 + 2 * 3`?",
+        "options": [
+            "21",
+            "11",
+            "13"
+        ],
+        "answer": "11"
+    },
+    {
+        "id": "843102",
+        "level": 1,
+        "title": "Built-in Functions for Numbers",
+        "short_explanation": "Python offers built-in functions like `min()`, `max()`, `abs()` for numerical operations, and `int()`, `float()` for type conversion.",
+        "short_explanation_hinglish": "Python numerical operations ke liye `min()`, `max()`, `abs()` jaise built-in functions provide karta hai, aur type conversion ke liye `int()`, `float()` bhi.",
+        "syntax": "min(val1, val2, ...)\nmax(val1, val2, ...)\nabs(number)\nint(value)\nfloat(value)",
+        "deep_explanation": "Python provides several convenient built-in functions for working with numbers. `min()` returns the smallest item in an iterable or the smallest of two or more arguments. `max()` returns the largest. `abs()` returns the absolute value of a number. Additionally, `int()` and `float()` can convert values to integer and floating-point types, respectively. They can even parse numerical strings into numbers.",
+        "deep_explanation_hinglish": "Python numbers ke saath kaam karne ke liye kai convenient built-in functions provide karta hai. `min()` ek iterable mein sabse chhota item ya do ya do se adhik arguments mein sabse chhota value return karta hai. `max()` sabse bada return karta hai. `abs()` ek number ka absolute value return karta hai. Iske alawa, `int()` aur `float()` values ko kramashah integer aur floating-point types mein convert kar sakte hain. Ye numerical strings ko bhi numbers mein parse kar sakte hain.",
+        "code_snippet": "print(min(1, 5, 2))\nprint(max(10, 20))\nprint(abs(-50))\nprint(float(7))\nprint(int('123') + 1)",
+        "question": "Which function would you use to convert the string '50' into an integer?",
+        "options": [
+            "str_to_int('50')",
+            "int('50')",
+            "to_integer('50')"
+        ],
+        "answer": "int('50')"
+    }
+]
