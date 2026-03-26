@@ -178,5 +178,131 @@
             "to_integer('50')"
         ],
         "answer": "int('50')"
+    },
+    {
+        "id": "814239",
+        "level": 1,
+        "title": "Introduction to Functions",
+        "short_explanation": "Functions are reusable blocks of code that perform a specific task.",
+        "short_explanation_hinglish": "Funkshans reusable block hain jo ek specific task karte hain.",
+        "syntax": "def function_name(parameters):",
+        "deep_explanation": "Functions can take arguments, return values, and can be used to organize code into reusable modules.",
+        "deep_explanation_hinglish": "Funkshans argument le sakte hain, value return kar sakte hain, aur code ko reusable module mein organize karne ke liye use kiya ja sakta hai.",
+        "code_snippet": "def greet(name): print('Hello, ' + name)",
+        "question": "What is the purpose of the def keyword in Python?",
+        "options": [
+            "To define a variable",
+            "To define a function",
+            "To define a loop"
+        ],
+        "answer": "To define a function"
+    },
+    {
+        "id": "351092",
+        "level": 1,
+        "title": "Using the help() Function",
+        "short_explanation": "The help() function is used to get information about a function or module.",
+        "short_explanation_hinglish": "Help() function ka use kisi function ya module ke baare mein jaankari pane ke liye kiya jaata hai.",
+        "syntax": "help(function_name)",
+        "deep_explanation": "The help() function can be used to get information about built-in functions, modules, and user-defined functions.",
+        "deep_explanation_hinglish": "Help() function ka use built-in function, module, aur user-defined function ke baare mein jaankari pane ke liye kiya ja sakta hai.",
+        "code_snippet": "help(print)",
+        "question": "What is the purpose of the help() function in Python?",
+        "options": [
+            "To get information about a function or module",
+            "To define a function",
+            "To execute a function"
+        ],
+        "answer": "To get information about a function or module"
+    },
+    {
+        "id": "270815",
+        "level": 2,
+        "title": "Defining Functions",
+        "short_explanation": "Functions can be defined using the def keyword.",
+        "short_explanation_hinglish": "Funkshans def keyword ka use karke define kiya ja sakta hai.",
+        "syntax": "def function_name(parameters):",
+        "deep_explanation": "Functions can take arguments, return values, and can be used to organize code into reusable modules.",
+        "deep_explanation_hinglish": "Funkshans argument le sakte hain, value return kar sakte hain, aur code ko reusable module mein organize karne ke liye use kiya ja sakta hai.",
+        "code_snippet": "def greet(name): print('Hello, ' + name)",
+        "question": "How do you define a function in Python?",
+        "options": [
+            "Using the def keyword",
+            "Using the class keyword",
+            "Using the import keyword"
+        ],
+        "answer": "Using the def keyword"
+    },
+    {
+        "id": "628391",
+        "level": 2,
+        "title": "Docstrings",
+        "short_explanation": "Docstrings are used to document functions and modules.",
+        "short_explanation_hinglish": "Docstring ka use function aur module ko document karne ke liye kiya jaata hai.",
+        "syntax": "'''docstring'''",
+        "deep_explanation": "Docstrings are used to provide a description of a function or module, and can be accessed using the help() function.",
+        "deep_explanation_hinglish": "Docstring ka use function ya module ke baare mein description provide karne ke liye kiya jaata hai, aur help() function ka use karke access kiya ja sakta hai.",
+        "code_snippet": "def greet(name): '''Print a greeting message''' print('Hello, ' + name)",
+        "question": "What is the purpose of a docstring in Python?",
+        "options": [
+            "To document a function or module",
+            "To define a function",
+            "To execute a function"
+        ],
+        "answer": "To document a function or module"
+    },
+    {
+        "id": "194827",
+        "level": 3,
+        "title": "Functions that Don't Return",
+        "short_explanation": "Functions can be defined without a return statement.",
+        "short_explanation_hinglish": "Funkshans return statement ke bina define kiya ja sakta hai.",
+        "syntax": "def function_name(parameters):",
+        "deep_explanation": "Functions without a return statement return None by default.",
+        "deep_explanation_hinglish": "Return statement ke bina function None return karta hai.",
+        "code_snippet": "def greet(name): print('Hello, ' + name)",
+        "question": "What is the default return value of a function without a return statement in Python?",
+        "options": [
+            "None",
+            "True",
+            "False"
+        ],
+        "answer": "None"
+    },
+    {
+        "id": "463982",
+        "level": 3,
+        "title": "Default Arguments",
+        "short_explanation": "Functions can have default argument values.",
+        "short_explanation_hinglish": "Funkshans mein default argument value ho sakte hain.",
+        "syntax": "def function_name(parameter=default_value):",
+        "deep_explanation": "Default argument values are used when an argument is not provided.",
+        "deep_explanation_hinglish": "Default argument value ka use tab hota hai jab argument provide nahi kiya jata hai.",
+        "code_snippet": "def greet(name='World'): print('Hello, ' + name)",
+        "question": "What is the purpose of default argument values in Python?",
+        "options": [
+            "To provide a default value for an argument",
+            "To define a function",
+            "To execute a function"
+        ],
+        "answer": "To provide a default value for an argument"
+    },
+    {
+        "id": "135790",
+        "level": 3,
+        "title": "Functions Applied to Functions",
+        "short_explanation": "Functions can be passed as arguments to other functions.",
+        "short_explanation_hinglish": "Funkshans ko dusre function ke argument ke roop mein pass kiya ja sakta hai.",
+        "syntax": "def function_name(function_argument):",
+        "deep_explanation": "Functions can be used as higher-order functions, which can operate on other functions.",
+        "deep_explanation_hinglish": "Funkshans ko higher-order function ke roop mein use kiya ja sakta hai, jo dusre function par operate kar sakte hain.",
+        "code_snippet": "def call(function, argument): return function(argument)",
+        "question": "What is the purpose of higher-order functions in Python?",
+        "options": [
+            "To operate on other functions",
+            "To define a function",
+            "To execute a function"
+        ],
+        "answer": "To operate on other functions"
     }
 ]
