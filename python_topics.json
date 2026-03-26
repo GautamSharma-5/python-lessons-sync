@@ -304,5 +304,80 @@
             "To execute a function"
         ],
         "answer": "To operate on other functions"
+    },
+    {
+        "id": "f4e1a2",
+        "level": 1,
+        "short_explanation": "The help() function in Python is used to get information about a function or module. It displays the header of the function and a brief English description of what the function does.",
+        "deep_explanation": "The help() function is a built-in Python function that provides information about a function or module. When you call help() on a function, it displays the header of the function, which includes the function name and its parameters, as well as a brief English description of what the function does. For example, if you call help(round), it will display the header of the round function and a description of what it does. The help() function is very useful when you're not sure what a function does or how to use it.",
+        "short_explanation_hinglish": "Help function se hume pata chalta hai ki koi function kya karta hai. Isme function ke header aur uske bare me ek chota description milta hai.",
+        "deep_explanation_hinglish": "Help function ek built-in Python function hai jo hume kisi function ya module ke bare me jaankari deta hai. Jab hum help() function ko kisi function par call karte hai, to ye function ke header ko display karta hai, jisme function ka naam aur uske parameters hote hai, aur saath hi ye bhi batata hai ki function kya karta hai. Udaharan ke liye, agar hum help(round) call karte hai, to ye round function ke header ko display karega aur bataega ki ye kya karta hai.",
+        "question": "What is the purpose of the help() function in Python?",
+        "options": [
+            "To execute a function",
+            "To get information about a function or module",
+            "To define a new function"
+        ],
+        "answer": "To get information about a function or module"
+    },
+    {
+        "id": "a6d2f3",
+        "level": 1,
+        "short_explanation": "Defining a function in Python involves using the def keyword followed by the function name and parameters. The function body is indented and contains the code that is executed when the function is called.",
+        "deep_explanation": "Defining a function in Python is a way to group a set of statements together to perform a specific task. The def keyword is used to define a function, followed by the function name and parameters in parentheses. The function body is indented and contains the code that is executed when the function is called. For example, the least_difference function is defined to take three arguments and return the smallest difference between any two numbers. The function body calculates the differences between the numbers and returns the smallest one.",
+        "short_explanation_hinglish": "Function define karne ke liye hum def keyword ka use karte hai, phir function naam aur parameters likhte hai. Function body me code hota hai jo function call hone par execute hota hai.",
+        "deep_explanation_hinglish": "Function define karna Python me ek tarah se code ko group karna hai taaki hum ek specific task perform kar sake. Def keyword ka use function define karne ke liye hota hai, phir function naam aur parameters parentheses me likhe jate hai. Function body me code hota hai jo function call hone par execute hota hai. Udaharan ke liye, least_difference function ko define kiya gaya hai taaki ye teen arguments le aur sabse chota difference return kare.",
+        "question": "What is the purpose of the def keyword in Python?",
+        "options": [
+            "To execute a function",
+            "To define a new function",
+            "To get information about a function"
+        ],
+        "answer": "To define a new function"
+    },
+    {
+        "id": "b9e4c5",
+        "level": 2,
+        "short_explanation": "The return statement in Python is used to exit a function and return a value to the caller. If no return statement is provided, the function returns None by default.",
+        "deep_explanation": "The return statement in Python is used to exit a function and return a value to the caller. When a return statement is encountered, the function execution stops and the value specified in the return statement is returned to the caller. If no return statement is provided, the function returns None by default. This means that if a function does not explicitly return a value, it will return None. For example, the least_difference function returns the smallest difference between any two numbers, but if we remove the return statement, it will return None.",
+        "short_explanation_hinglish": "Return statement ka use function se exit karne aur caller ko value return karne ke liye hota hai. Agar return statement nahi diya gaya to function None return karta hai.",
+        "deep_explanation_hinglish": "Return statement ka use function se exit karne aur caller ko value return karne ke liye hota hai. Jab return statement milta hai, to function execution band ho jata hai aur return statement me specified value caller ko return ho jata hai. Agar return statement nahi diya gaya to function None return karta hai. Iska matlab hai ki agar function explicitly value return nahi karta to ye None return karega.",
+        "question": "What happens if a function does not have a return statement?",
+        "options": [
+            "The function returns None",
+            "The function raises an error",
+            "The function returns the last calculated value"
+        ],
+        "answer": "The function returns None"
+    },
+    {
+        "id": "d1f6g7",
+        "level": 2,
+        "short_explanation": "Docstrings in Python are used to provide a description of a function or module. They are written as a triple-quoted string and are displayed when the help() function is called on the function or module.",
+        "deep_explanation": "Docstrings in Python are used to provide a description of a function or module. They are written as a triple-quoted string and are displayed when the help() function is called on the function or module. Docstrings are a good way to document your code and make it easier for others to understand how to use your functions or modules. For example, the least_difference function has a docstring that describes what the function does and provides an example of how to use it.",
+        "short_explanation_hinglish": "Docstring ka use function ya module ke bare me description dene ke liye hota hai. Ye triple-quoted string me likhe jate hai aur help() function call karne par display hote hai.",
+        "deep_explanation_hinglish": "Docstring ka use function ya module ke bare me description dene ke liye hota hai. Ye triple-quoted string me likhe jate hai aur help() function call karne par display hote hai. Docstring code ko document karne ka ek accha tarika hai aur doosron ko aapke functions ya modules ka use karne me madad karta hai.",
+        "question": "What is the purpose of a docstring in Python?",
+        "options": [
+            "To execute a function",
+            "To provide a description of a function or module",
+            "To define a new function"
+        ],
+        "answer": "To provide a description of a function or module"
+    },
+    {
+        "id": "c8h2i1",
+        "level": 3,
+        "short_explanation": "Higher-order functions in Python are functions that take other functions as arguments or return functions as output. They are used to abstract away low-level details and provide a more functional programming style.",
+        "deep_explanation": "Higher-order functions in Python are functions that take other functions as arguments or return functions as output. They are used to abstract away low-level details and provide a more functional programming style. For example, the call function takes another function as an argument and calls it with a given argument. The squared_call function takes another function as an argument and calls it twice with a given argument. Higher-order functions are a powerful tool in Python and are used in many libraries and frameworks.",
+        "short_explanation_hinglish": "Higher-order functions Python me wo functions hote hai jo doosre functions ko arguments ke roop me leta hai ya functions ko output ke roop me return karta hai.",
+        "deep_explanation_hinglish": "Higher-order functions Python me wo functions hote hai jo doosre functions ko arguments ke roop me leta hai ya functions ko output ke roop me return karta hai. Ye low-level details ko abstract karne ke liye use hote hai aur ek adhik functional programming style provide karte hai.",
+        "question": "What is the purpose of a higher-order function in Python?",
+        "options": [
+            "To execute a function",
+            "To abstract away low-level details and provide a more functional programming style",
+            "To define a new function"
+        ],
+        "answer": "To abstract away low-level details and provide a more functional programming style"
     }
 ]
